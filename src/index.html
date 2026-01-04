@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تسک دوره جاوااسکریپت</title>
+    <link rel="stylesheet" href="./styles/index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <div id="page1">
+      <div class="list-pay-title">
+          <h2> لیست تراکنش ها</h2>
+      </div>
+      <section class="continer description-btn">
+        <button id="loadBtn" class="btn btn--primary btn--block">بار گذاری تراکنش ها </button>
+      </section>
+    </div>
+
+    <!-- صفحه 2 -->
+      <div id="page2" class="hidden">
+        <div class="page2-header">
+          <h3>لیست تراکنش ها</h3>
+          <form class="search-box">
+            <input type="text" id="search" placeholder="جستجو تراکنش  ...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </form>
+        </div>
+            <!-- اینجا جدول یا لیست تراکنش‌ها -->
+          <div class="transactions-box">
+            <h3>لیست تراکنش های شما</h3>
+            <table class="table-pay">
+              <thead>
+                <tr class="table-pay-header">
+                  <th>ردیف</th>
+                  <th>نوع تراکنش</th>
+                  <th id="sort-price">مبلغ
+                    <span class="arrow">
+                      <i class="fa-solid fa-angle-down"></i>
+                    </span>
+                  </th>
+                  <th>شماره پیگیری</th>
+                  <th id="sort-date">تاریخ تراکنش
+                    <span class="arrow active">
+                      <i class="fa-solid fa-angle-down"></i>
+                    </span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="payments-body">
+              <!-- ردیف‌ها از JS ساخته می‌شوند -->
+              </tbody>
+            </table>
+          </div>
+      </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
